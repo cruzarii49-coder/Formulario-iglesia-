@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iglesia Jehova Kabod - Registro</title>
+    <link rel="stylesheet" href="./css/estilos.css" />
+  </head>
+  <body>
+    <div class="header-container">
+      <img src="./src/assets/Logo_kabod.png" alt="Logo Jehova Kabod" class="logo-iglesia" />
+      <h2>Centro de Avivamiento Jehova Kabod</h2>
+      <p class="subtitulo">Formulario de Registro de Miembros</p>
+    </div>
+
+    <form id="formIglesia">
+      <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+      </div>
+
+      <div class="campo">
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" required />
+      </div>
+
+      <div class="campo">
+        <label for="ministerio">Ministerio al que pertenece o le gustaría pertenecer:</label>
+        <select id="ministerio" name="ministerio" required>
+          <option value="">-- Selecciona un ministerio --</option>
+          <option value="Alabanza">Alabanza</option>
+          <option value="Jóvenes">Jóvenes</option>
+          <option value="Damas">Damas</option>
+          <option value="Caballeros">Caballeros</option>
+          <option value="Niños / Escuela Dominical">Niños / Escuela Dominical</option>
+          <option value="Ujieres / Protocolo">Ujieres / Protocolo</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label>¿Es miembro bautizado?:</label>
+        <input type="radio" id="bautizado_si" name="bautizado" value="Sí" required />
+        <label for="bautizado_si" style="display:inline; font-weight:normal;">Sí</label>
+        &nbsp;&nbsp;
+        <input type="radio" id="bautizado_no" name="bautizado" value="No" />
+        <label for="bautizado_no" style="display:inline; font-weight:normal;">No</label>
+      </div>
+
+      <div class="campo">
+        <label>Días que asiste a los cultos:</label>
+        <input type="checkbox" id="domingo" name="dias" value="Domingo" />
+        <label for="domingo" style="display:inline; font-weight:normal;">Domingo</label><br />
+        <input type="checkbox" id="martes" name="dias" value="Martes" />
+        <label for="martes" style="display:inline; font-weight:normal;">Martes</label><br />
+        <input type="checkbox" id="jueves" name="dias" value="Jueves" />
+        <label for="jueves" style="display:inline; font-weight:normal;">Jueves</label>
+      </div>
+
+      <div class="campo">
+        <label for="peticion">Petición de oración o comentario:</label>
+        <textarea id="peticion" name="peticion" rows="3"></textarea>
+      </div>
+
+      <button type="submit">Registrar Datos</button>
+    </form>
+
+    <!-- SECCIÓN DE LISTA DE PERSONAS INSCRITAS -->
+    <hr class="separador" />
+    <div class="seccion-registrados">
+      <h3>Personas Inscritas</h3>
+      <ul id="listaRegistrados">
+        <li class="sin-registros">Aún no hay personas registradas.</li>
+      </ul>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
